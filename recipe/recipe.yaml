@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: chemparseplot
-  version: "1.16.0"
+  version: "1.17.2"
   python_min: "3.11"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/chemparseplot/chemparseplot-${{ version }}.tar.gz
-  sha256: 505f219955074f3ca67358a497d79454a32d4b3a93ff05c241e37a38642835b4
+  sha256: f304f6f1f13a7a658fbdfe5263b46f928032cc4f14b269d1f830aa904a4daa25
 
 build:
   noarch: python
